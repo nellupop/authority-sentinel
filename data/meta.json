@@ -1,4 +1,4 @@
 {
-  "last_synced_utc": "2026-12-24T08:22:27Z",
+  "last_synced_utc": "2026-12-24T15:47:14Z",
   "note": "Auto-synced by a scheduled GitHub Action running authority_diff.py against live Solana RPC. See .github/workflows/sync-state.yml."
 }
